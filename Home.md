@@ -1,6 +1,6 @@
 # bastion_linux
 
-**Dokumentation:** [pissmyran.github.io/bastion_linux](https://pissmyran.github.io/bastion_linux/)
+**Documentation:** [pissmyran.github.io/bastion_linux](https://pissmyran.github.io/bastion_linux/)
 
 ## Ingångar
 
