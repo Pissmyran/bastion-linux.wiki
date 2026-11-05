@@ -1,15 +1,15 @@
-# bastion_linux
+# bastion-linux
 
-**Documentation:** [pissmyran.github.io/bastion_linux](https://pissmyran.github.io/bastion_linux/)
+**Documentation:** [pissmyran.github.io/bastion-linux](https://pissmyran.github.io/bastion-linux/)
 
 ## Ingångar
 
 - [Dokumentation](Documentation)
-- [Repository](https://github.com/pissmyran/bastion_linux)
-- [README](https://github.com/pissmyran/bastion_linux/blob/main/README.md)
-- [Versionsstyrda docs](https://github.com/pissmyran/bastion_linux/tree/main/docs)
-- [Issues](https://github.com/pissmyran/bastion_linux/issues)
-- [Discussions](https://github.com/pissmyran/bastion_linux/discussions)
+- [Repository](https://github.com/Pissmyran/bastion-linux)
+- [README](https://github.com/Pissmyran/bastion-linux/blob/main/README.md)
+- [Versionsstyrda docs](https://github.com/Pissmyran/bastion-linux/tree/main/docs)
+- [Issues](https://github.com/Pissmyran/bastion-linux/issues)
+- [Discussions](https://github.com/Pissmyran/bastion-linux/discussions)
 
 ## Ägarskap
 
